@@ -64,7 +64,7 @@ The audit engine intentionally avoids using AI for pricing recommendations. Inst
 
 ## Live Demo
 
-https://your-vercel-url.vercel.app
+https://stackaudit-three.vercel.app/?utm_source=chatgpt.com
 
 ## Design Direction
 
